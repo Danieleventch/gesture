@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP RMCF0603JG560R
+D RES, 0603, 10K 560 ohm, 5%, 0.1W
+K
+F https://www.seielect.com/Catalog/SEI-RMCF_RMCP.pdf
+$ENDCMP
+#
+#End Doc Library

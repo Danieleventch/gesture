@@ -1,0 +1,9 @@
+Manufacturer=Stackpole Electronics, Inc.
+PartNumber=RMCF0603JG560R
+PartCategory=Resistor
+PackageCategory=Resistor Chip
+PinCount=2
+Version=4.1
+Released=2023-03-07 11:26:02
+Downloaded=2025-11-10 20:45:29
+3D=Y

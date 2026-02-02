@@ -1,0 +1,219 @@
+(footprint "PAD1_Prox_inner"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "72af68cc-294c-4a04-a53c-ac301197f374")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "PAD1_Prox_inner"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0bd4550d-eee9-4c61-8a75-e3932c372b70")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e418edea-3340-4438-ad03-a744b36d39eb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6861bfe9-54f3-40d3-977e-621baa9d32b7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(arc
+				(start -7 -7)
+				(mid -9.12132 -6.12132)
+				(end -10 -4)
+			)
+			(arc
+				(start -10 4)
+				(mid -9.12132 6.12132)
+				(end -7 7)
+			)
+			(xy 0 7) (xy 0 5)
+			(arc
+				(start -7 5)
+				(mid -7.707107 4.707107)
+				(end -8 4)
+			)
+			(arc
+				(start -8 -4)
+				(mid -7.707107 -4.707107)
+				(end -7 -5)
+			)
+			(xy 0 -5) (xy 0 -7)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "fa7a9f1d-6448-4475-a2eb-3589a0e6fd0d")
+	)
+	(fp_poly
+		(pts
+			(arc
+				(start 7 7)
+				(mid 9.12132 6.12132)
+				(end 10 4)
+			)
+			(arc
+				(start 10 -4)
+				(mid 9.12132 -6.12132)
+				(end 7 -7)
+			)
+			(xy 0 -7) (xy 0 -5)
+			(arc
+				(start 7 -5)
+				(mid 7.707107 -4.707107)
+				(end 8 -4)
+			)
+			(arc
+				(start 8 4)
+				(mid 7.707107 4.707107)
+				(end 7 5)
+			)
+			(xy 0 5) (xy 0 7)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "2c6ce247-9a32-49be-a39e-19f2b80bc69f")
+	)
+	(fp_rect
+		(start -11 -8)
+		(end 11 8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "bc92fc2d-fbd6-454e-b23a-bcae21cd7c58")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6b4aee0f-2daf-4c1d-a0cf-e8ab831b895f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd custom
+		(at 0 -6)
+		(size 1.905 1.905)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(arc
+						(start 7 13)
+						(mid 9.12132 12.12132)
+						(end 10 10)
+					)
+					(arc
+						(start 10 2)
+						(mid 9.12132 -0.12132)
+						(end 7 -1)
+					)
+					(xy 0 -1) (xy 0 1)
+					(arc
+						(start 7 1)
+						(mid 7.707107 1.292893)
+						(end 8 2)
+					)
+					(arc
+						(start 8 10)
+						(mid 7.707107 10.707107)
+						(end 7 11)
+					)
+					(xy 0 11) (xy 0 13)
+				)
+				(width 0)
+				(fill yes)
+			)
+			(gr_poly
+				(pts
+					(arc
+						(start -7 -1)
+						(mid -9.12132 -0.12132)
+						(end -10 2)
+					)
+					(arc
+						(start -10 10)
+						(mid -9.12132 12.12132)
+						(end -7 13)
+					)
+					(xy 0 13) (xy 0 11)
+					(arc
+						(start -7 11)
+						(mid -7.707107 10.707107)
+						(end -8 10)
+					)
+					(arc
+						(start -8 2)
+						(mid -7.707107 1.292893)
+						(end -7 1)
+					)
+					(xy 0 1) (xy 0 -1)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "3987e479-c9ca-47f0-9f47-36f852099ec0")
+	)
+	(group ""
+		(uuid "0964a8c7-1ad9-4c91-a924-e6165acec72e")
+		(members "2c6ce247-9a32-49be-a39e-19f2b80bc69f" "fa7a9f1d-6448-4475-a2eb-3589a0e6fd0d")
+	)
+	(embedded_fonts no)
+)

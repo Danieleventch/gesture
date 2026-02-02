@@ -1,0 +1,16 @@
+.RMCF0603JG560R :1 ;RES, 0603, 10K 560 ohm, 5%, 0.1W
+RESC1608X55N
+*STM R
+*NGS
+*PLB 1="1" 2="2"
+*MXP 2
+*DFN RMCF0603JG560R
+~!Mouser Part Number (-)
+~!Mouser Price/Stock (-)
+~!Manufacturer_Name (Stackpole Electronics, Inc.)
+~!Manufacturer_Part_Number (RMCF0603JG560R)
+~!Link Datasheet (https://www.seielect.com/Catalog/SEI-RMCF_RMCP.pdf)
+~!Height (0.55mm)
+~!3D_Model (RMCF0603JG560R)
+RMCF0603JG560R
+1.1!U 2.1!U 

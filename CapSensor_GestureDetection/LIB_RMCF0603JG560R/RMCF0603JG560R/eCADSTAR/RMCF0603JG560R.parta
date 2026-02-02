@@ -1,0 +1,66 @@
+(Japanese_coding: sjis)
+(function "ECS_14749309"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2023-03-07-11:26:02)
+    (utime 2023-11-09-06:27:59)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+    )
+    (property "symbolName" "RMCF0603JG560R")
+)
+
+
+(pinAssign "ECS_14749309"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2023-03-07-11:26:02)
+    (utime 2023-11-09-06:27:59)
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_14749309")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "RMCF0603JG560R")
+)
+
+
+(part "RMCF0603JG560R"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2023-03-07-11:26:02)
+    (utime 2023-11-09-06:27:59)
+    (packageRef "RMCF0603JG560R")
+    (pinAssignRef "ECS_14749309")
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "NO")
+    (property "refDesPrefix" "R")
+    (property "description" "RES, 0603, 10K 560 ohm, 5%, 0.1W")
+    (property "Mouser_Part_Number" "")
+    (property "Mouser_Price/Stock" "")
+    (property "Manufacturer_Name" "Stackpole Electronics, Inc.")
+    (property "Manufacturer_Part_Number" "RMCF0603JG560R")
+    (property "Datasheet_Link" "https://www.seielect.com/Catalog/SEI-RMCF_RMCP.pdf")
+    (property "compAreaTopHeight" 0.55)
+)
+
+

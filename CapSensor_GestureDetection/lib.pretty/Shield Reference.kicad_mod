@@ -1,0 +1,140 @@
+(footprint "Shield Reference"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e779cd20-873f-40e5-a484-5a9e4698a1e0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Shield Reference"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "29434105-8dea-45cb-a868-b9c73aa1179d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "40a97d38-474e-456b-aba4-8c39d62892bc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ffdbb25a-42b9-4826-951d-ee44f733fc6f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(arc
+				(start -13 11)
+				(mid -12.414214 12.414214)
+				(end -11 13)
+			)
+			(xy 0 13) (xy 0 14.5)
+			(arc
+				(start -11 14.5)
+				(mid -13.474874 13.474874)
+				(end -14.5 11)
+			)
+			(arc
+				(start -14.5 -11)
+				(mid -13.474874 -13.474874)
+				(end -11 -14.5)
+			)
+			(xy 0 -14.5) (xy 0 -13)
+			(arc
+				(start -11 -13)
+				(mid -12.414214 -12.414214)
+				(end -13 -11)
+			)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "de631f20-51da-4d58-8a7e-57ee0f8bd315")
+	)
+	(fp_poly
+		(pts
+			(arc
+				(start 13 -11)
+				(mid 12.414214 -12.414214)
+				(end 11 -13)
+			)
+			(xy 0 -13) (xy 0 -14.5)
+			(arc
+				(start 11 -14.5)
+				(mid 13.474874 -13.474874)
+				(end 14.5 -11)
+			)
+			(arc
+				(start 14.5 11)
+				(mid 13.474874 13.474874)
+				(end 11 14.5)
+			)
+			(xy 0 14.5) (xy 0 13)
+			(arc
+				(start 11 13)
+				(mid 12.414214 12.414214)
+				(end 13 11)
+			)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "8b7f192a-5325-4a3c-bb39-31f94dc5d415")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d9150b72-a433-4e34-94b3-0297847511e8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(group ""
+		(uuid "5a2f2236-e72d-446b-8674-4c51bb025a66")
+		(members "8b7f192a-5325-4a3c-bb39-31f94dc5d415" "de631f20-51da-4d58-8a7e-57ee0f8bd315")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,89 @@
+(footprint "Prox_CSD"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "3d4cdae9-a86a-4e51-b7b0-2ca1272e562a")
+		(effects
+			(font (size 1 1) (thickness 0.1))
+		)
+	)
+	(property "Value" "Prox_CSD"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "7da41f21-678d-411d-89db-3c240e46dcc8")
+		(effects
+			(font (size 1 1) (thickness 0.15))
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d9aee406-a829-4007-bb44-160e28a24bf0")
+		(effects
+			(font (size 1 1) (thickness 0.15))
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ff962458-bf57-46da-acca-a01212059a5e")
+		(effects
+			(font (size 1 1) (thickness 0.15))
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -12.5 -22.5)
+		(end 12.5 -3.5)
+		(stroke (width 2) (type solid))
+		(fill no)
+		(layer "F.Mask")
+		(uuid "c6b6a489-9f07-4cbd-afdc-d2551b919aff")
+	)
+	(fp_rect
+		(start -15 -25.5)
+		(end 15 -0.5)
+		(stroke (width 0.1) (type solid))
+		(fill no)
+		(layer "F.Adhes")
+		(uuid "2ff46f91-afc6-48ce-adc6-dc9d67c24144")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "38edacba-dd03-4029-938d-76a1a06fa424")
+		(effects
+			(font (size 1 1) (thickness 0.15))
+		)
+	)
+	(pad "1" smd custom
+		(at 12.553158 -22.515421)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_rect
+				(start -25.053158 0.015421)
+				(end -0.053158 19.015421)
+				(width 1.5)
+				(fill no)
+			)
+		)
+		(uuid "1b365a54-e2df-425e-888a-746bb28d5296")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,84 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "RMCF0603JG560R"
+   (description "RES, 0603, 10K 560 ohm, 5%, 0.1W")
+   (family "RES")
+   (package "RESC1608X55N")
+   (attribute "Datasheet Link" "https://www.seielect.com/Catalog/SEI-RMCF_RMCP.pdf")
+   (attribute "Geometry.Height" "0.55mm")
+   (attribute "Mouser Part Number" "")
+   (attribute "Mouser Price/Stock" "")
+   (attribute "Manufacturer_Name" "Stackpole Electronics, Inc.")
+   (attribute "Manufacturer_Part_Number" "RMCF0603JG560R")
+   (gate
+    (symbol "RMCF0603JG560R")
+    (pin "1" 1 PS)
+    (pin "2" 2 PS)
+   )
+  )
+  (symbol "RMCF0603JG560R"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 50) (pt 500 50) (pt 500 -50) (pt 200 -50) (pt 200 50) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 0 -10) (rot 0) (just TOP LEFT) (visible false))
+    (number (pt 0 10) (rot 0) (just BOTTOM LEFT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 700 0) (rot 0) (mir X) (visible true))
+    (name (pt 0 -10) (rot 0) (just TOP LEFT) (visible false))
+    (number (pt 0 10) (rot 0) (just BOTTOM LEFT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "RESC1608X55N"
+   (units MM)
+   (layer OCCA
+    (graphic
+     (stroke 0.05)
+     (path
+      (closed true)
+      (pt -1.45 0.75)
+      (pt 1.45 0.75)
+      (pt 1.45 -0.75)
+      (pt -1.45 -0.75)
+      (pt -1.45 0.75))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -0.775 0.4)
+      (pt 0.775 0.4)
+      (pt 0.775 -0.4)
+      (pt -0.775 -0.4)
+      (pt -0.775 0.4))))
+   (leg 1 (pt -0.75 0) (padstack 0))
+   (leg 2 (pt 0.75 0) (padstack 0))
+   (padstack 0
+    (plated false)
+    (pad (layer TCOP) (rectf 0.9 1 0 0 90))
+   )
+   (model "RMCF0603JG560R.stp"
+    (euler 90 0 0)
+    (offset -0.7599999904632568 0.38999998569488525 0.009999999776482582)
+   )
+  )
+ )
+)

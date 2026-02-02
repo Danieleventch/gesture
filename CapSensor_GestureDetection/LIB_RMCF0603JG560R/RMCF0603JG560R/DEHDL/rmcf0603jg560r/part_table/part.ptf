@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'RMCF0603JG560R'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Stackpole Electronics, Inc.", "RMCF0603JG560R" (!) = "", "RESC1608X55N", "Resistor Chip", "", "", "RES, 0603, 10K 560 ohm, 5%, 0.1W", "https://www.seielect.com/Catalog/SEI-RMCF_RMCP.pdf", "0.55 mm"
+END_PART
+
+END.

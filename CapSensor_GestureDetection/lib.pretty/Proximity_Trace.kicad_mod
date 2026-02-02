@@ -1,0 +1,112 @@
+(footprint "Proximity_Trace"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d36b6f62-480d-4b5f-b7a3-8939ea207f3b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Proximity_Trace"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "5750e6b1-2cfe-4575-aab3-2ea194b7612b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "47cf775f-da83-4cd1-9626-201088e5b6c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0992bfa5-38f2-4b8f-969e-fe0a4fcbd613")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -11 -3.5) (xy 11 -3.5) (xy 11 -2) (xy -11 -2)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "071e434e-fba1-4fc2-b2a0-2a597c5339cc")
+	)
+	(fp_rect
+		(start -11.5 -4)
+		(end 11.5 -1.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "f67d15cf-fb69-4e2b-8bcc-c51aa0959178")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e3754312-3577-4840-b546-fd0a34236a7f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd custom
+		(at 0.021064 -2.731787)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -11.021064 -0.768213) (xy 10.978936 -0.768213) (xy 10.978936 0.731787) (xy -11.021064 0.731787)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "60eebc88-365f-4c7a-bfba-4fb1fce26f9c")
+	)
+	(embedded_fonts no)
+)

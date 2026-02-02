@@ -1,0 +1,122 @@
+(footprint "Circ_Prox_CSD_Pad1"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "8c58eb45-dce9-442e-aba6-a794e6e0c6cf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Circ_Prox_CSD_Pad1"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ed9ebd88-83a9-417a-917f-fa64ed964272")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "95852ea3-5e99-4b70-b38f-0542ec2db09e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b0c043a1-59fc-4b77-bfec-1755fe12a266")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_circle
+		(center 0 -25)
+		(end 17.5 -25)
+		(stroke
+			(width 2.3)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Mask")
+		(uuid "37836932-a058-42c8-981b-287c0fa55572")
+	)
+	(fp_circle
+		(center 0 -25)
+		(end 20 -25)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Adhes")
+		(uuid "c4fed454-c858-4124-8598-a42d881ff1c5")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "255e4d0e-71d2-4ef9-be7d-af398f1c4fbe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd custom
+		(at -12.273634 -37.47429)
+		(size 1.27 1.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 90)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_circle
+				(center 12.273634 12.47429)
+				(end 29.773634 12.47429)
+				(width 2)
+				(fill no)
+			)
+			(gr_poly
+				(pts
+					(xy 28.821134 12.02979) (xy 28.835635 11.956889) (xy 28.87693 11.895086) (xy 28.938733 11.853791)
+					(xy 29.011634 11.83929) (xy 30.535634 11.83929) (xy 30.608535 11.853791) (xy 30.670338 11.895086)
+					(xy 30.711633 11.956889) (xy 30.726134 12.02979) (xy 30.726134 12.91879) (xy 30.711633 12.991691)
+					(xy 30.670338 13.053494) (xy 30.608535 13.094789) (xy 30.535634 13.10929) (xy 29.011634 13.10929)
+					(xy 28.938733 13.094789) (xy 28.87693 13.053494) (xy 28.835635 12.991691) (xy 28.821134 12.91879)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "b9841185-ef06-4823-a7b2-ef66cc351364")
+	)
+	(embedded_fonts no)
+)
